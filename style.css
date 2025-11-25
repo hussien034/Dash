@@ -5352,7 +5352,7 @@ span.flatpickr-weekday,
 }
 @media (max-width: 560px) {
   .tab-btn {
-    padding: 2px!important;
+    padding: 0px!important;
     font-size: 0.75rem !important;
   }
   
