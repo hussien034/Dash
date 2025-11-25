@@ -5350,3 +5350,13 @@ span.flatpickr-weekday,
   height: 125vh !important;
 }
 }
+@media (max-width: 560px) {
+  .tab-btn {
+    padding: 2px!important;
+    font-size: 0.75rem !important;
+  }
+  
+  #tab-indicator {
+    height: 2px !important;
+  }
+}
